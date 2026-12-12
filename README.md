@@ -16,11 +16,11 @@ Hello 你好 こんにちは Bonjour Halo
   <img align="right" src="https://github.com/Fgaoxing/Fgaoxing/raw/main/myself/透明背景立绘.png" width="200px" />
 </a>
 
-Blog: https://www.yt-blog.top
+Blog: https://blog.fgx0.cn
 
 Bilibili: https://space.bilibili.com/1838629590
 
-Email: me@yt-blog.top or Fgaoxing0206@outlook.com
+Email: me@fgx0.cn or Fgaoxing0206@outlook.com
 
 Age: 16
 
@@ -28,7 +28,7 @@ Location: the People's Republic of China
 
 <br/>
 <a href="#">
-  <img align="left" src="https://github-readme-stats.yt-blog.top/api?username=Fgaoxing&show_icons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&include_all_commits=true&rank_icon=percentile" width="400px" />
+  <img align="left" src="https://github-readme-stats.fgx0.cn/api?username=Fgaoxing&show_icons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&include_all_commits=true&rank_icon=percentile" width="400px" />
   <a align="right" href="https://gitroll.io/profile/uoNxP5OUM55VQgAM69TK7Rr8W6u92" target="_blank"><img src="https://gitroll.io/api/badges/profiles/v1/uoNxP5OUM55VQgAM69TK7Rr8W6u92?theme=tokyoNight" alt="GitRoll Profile Badge" width="400px"/></a>
 </a>
 
@@ -36,7 +36,7 @@ Location: the People's Republic of China
 ### 🎚️Programming language used
 [![icon](https://img.shields.io/badge/-Python-3e74a2?style=flat-square&logo=Python&logoColor=fff)](https://www.python.org/) [![icon](https://img.shields.io/badge/-Go-00add8?style=flat-square&logo=Go&logoColor=fff)](https://go.dev/)  [![icon](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=Node.js&logoColor=fff)](https://nodejs.org/) ![icon](https://img.shields.io/badge/-Javascript-F7DF1E?style=flat-square&logo=Javascript&logoColor=000) ![icon](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=fff)
 
-![img](https://github-readme-stats.yt-blog.top/api/top-langs/?username=Fgaoxing&layout=compact)
+![img](https://github-readme-stats.fgx0.cn/api/top-langs/?username=Fgaoxing&layout=compact)
 
 ### 🐱Catgirl picture
 ![pic](https://api.suyanw.cn/api/mao/)
