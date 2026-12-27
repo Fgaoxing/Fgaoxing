@@ -1,6 +1,6 @@
 # GitHub Star Catalog
 
-*Last Updated: 2026-12-27 14:25*
+*Last Updated: 2026-12-27 19:33*
 
 
 ## 🌟 Statistics
@@ -52,35 +52,35 @@ Total Starred Repositories: 397
 
 ### GitHub官方语言分类
 
-- [free-programming-books](https://github.com/EbookFoundation/free-programming-books) ★404417
+- [free-programming-books](https://github.com/EbookFoundation/free-programming-books) ★404452
   - :books: Freely available programming books
-  - Created: 2013-10-11  Updated: 2026-12-21  ![License](https://img.shields.io/badge/license-cc-by-4.0-blue) `books` `education` `hacktoberfest`
+  - Created: 2013-10-11  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-cc-by-4.0-blue) `books` `education` `hacktoberfest`
 
-- [project-based-learning](https://github.com/practical-tutorials/project-based-learning) ★292424
+- [project-based-learning](https://github.com/practical-tutorials/project-based-learning) ★292453
   - Curated list of project-based tutorials
   - Created: 2017-04-12  Updated: 2026-12-21  ![License](https://img.shields.io/badge/license-mit-blue) `beginner-project` `cpp` `golang`
 
-- [dify](https://github.com/langgenius/dify) ★163805
+- [dify](https://github.com/langgenius/dify) ★163822
   - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
   - Created: 2023-04-12  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-other-blue) `agent` `agentic-ai` `agentic-framework`
 
-- [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ★151022
+- [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ★151050
   - 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
   - Created: 2024-03-11  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue) `ai-video-generator` `content-creation` `ffmpeg`
 
-- [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) ★105071
+- [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) ★105073
   - No description
   - Created: 2024-12-26  Updated: 2025-08-28  ![License](https://img.shields.io/badge/license-mit-blue)
 
-- [sglang](https://github.com/sgl-project/sglang) ★40236
+- [sglang](https://github.com/sgl-project/sglang) ★40241
   - SGLang is a high-performance serving framework for large language models and multimodal models.
   - Created: 2024-01-08  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-apache-2.0-blue) `attention` `blackwell` `cuda`
 
-- [awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) ★21433
+- [awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) ★21432
   - 🆓免费的 ChatGPT 镜像网站列表，持续更新。List of free ChatGPT mirror sites, continuously updated. 
   - Created: 2023-03-09  Updated: 2025-06-23  ![License](https://img.shields.io/badge/license-mit-blue) `awesome` `awesome-list` `chat`
 
-- [stock](https://github.com/myhhub/stock) ★15755
+- [stock](https://github.com/myhhub/stock) ★15758
   - stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。
   - Created: 2023-03-21  Updated: 2026-04-02  ![License](https://img.shields.io/badge/license-apache-2.0-blue) `backtest` `backtesting` `broker-trading-platform`
 
@@ -96,7 +96,7 @@ Total Starred Repositories: 397
   - Exphub[漏洞利用脚本库] 包括Webloigc、Struts2、Tomcat、Nexus、Solr、Jboss、Drupal的漏洞利用脚本，最新添加CVE-2020-14882、CVE-2020-11444、CVE-2020-10204、CVE-2020-10199、CVE-2020-1938、CVE-2020-2551、CVE-2020-2555、CVE-2020-2883、CVE-2019-17558、CVE-2019-6340
   - Created: 2020-04-01  Updated: 2021-04-04  `cve-2020-10199` `cve-2020-10204` `cve-2020-11444`
 
-- [Dress](https://github.com/Cute-Dress/Dress) ★3553
+- [Dress](https://github.com/Cute-Dress/Dress) ★3555
   - 好耶 是女装 | 备份·接受PR
   - Created: 2023-01-28  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-other-blue)
 
@@ -496,7 +496,7 @@ Total Starred Repositories: 397
 
 ### GitHub官方语言分类
 
-- [up](https://github.com/byoungd/up) ★71711
+- [up](https://github.com/byoungd/up) ★71715
   - 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。
   - Created: 2017-05-30  Updated: 2026-12-15  ![License](https://img.shields.io/badge/license-other-blue) `ai-literacy` `chinese` `english-learning`
 
@@ -508,7 +508,7 @@ Total Starred Repositories: 397
   - 大概是2020年最全的免费可商用字体，这里收录的商免字体都能找到明确的授权出处，可以放心使用，持续更新中...
   - Created: 2020-01-08  Updated: 2025-02-27  `cjk` `font` `free`
 
-- [SysMocap](https://github.com/xianfei/SysMocap) ★3305
+- [SysMocap](https://github.com/xianfei/SysMocap) ★3306
   - A real-time motion capture system for 3D virtual character animating.
   - Created: 2022-03-09  Updated: 2026-12-01  ![License](https://img.shields.io/badge/license-mpl-2.0-blue) `augmented-reality` `augmented-reality-applications` `mocap`
 
@@ -658,23 +658,23 @@ Total Starred Repositories: 397
 
 ### GitHub官方语言分类
 
-- [ollama](https://github.com/ollama/ollama) ★191587
+- [ollama](https://github.com/ollama/ollama) ★191609
   - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
   - Created: 2023-06-26  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue) `deepseek` `gemma` `glm`
 
-- [go](https://github.com/golang/go) ★138652
+- [go](https://github.com/golang/go) ★138662
   - The Go programming language
   - Created: 2014-08-19  Updated: 2026-12-25  ![License](https://img.shields.io/badge/license-bsd-3-clause-blue) `go` `golang` `language`
 
-- [YesPlayMusic](https://github.com/qier222/YesPlayMusic) ★34233
+- [YesPlayMusic](https://github.com/qier222/YesPlayMusic) ★34237
   - All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.
   - Created: 2020-10-09  Updated: 2026-12-21  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `desktop-app` `emby` `go`
 
-- [CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) ★30785
+- [CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) ★30790
   - 🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~
   - Created: 2020-08-30  Updated: 2026-09-15  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `cdn` `cloudflare` `go`
 
-- [SafeLine](https://github.com/chaitin/SafeLine) ★23729
+- [SafeLine](https://github.com/chaitin/SafeLine) ★23730
   - SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits.
   - Created: 2023-04-12  Updated: 2026-11-23  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `api-gateway` `application-security` `appsec`
 
@@ -682,19 +682,19 @@ Total Starred Repositories: 397
   - Ip2region is an offline IP-to-Region localization library and IP data management framework with both IPv4 and IPv6 supports, 10-microsecond level query efficiency, xdb search client for many programming languages
   - Created: 2015-11-02  Updated: 2026-12-23  ![License](https://img.shields.io/badge/license-other-blue) `ip-address` `ip-address-database` `ip-address-location`
 
-- [gnet](https://github.com/panjf2000/gnet) ★11282
+- [gnet](https://github.com/panjf2000/gnet) ★11281
   - 🚀 gnet is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go.
   - Created: 2019-02-24  Updated: 2026-12-26  ![License](https://img.shields.io/badge/license-apache-2.0-blue) `async` `asynchronous` `epoll`
 
 - [pq](https://github.com/lib/pq) ★9978
   - Go PostgreSQL driver for database/sql
-  - Created: 2012-03-12  Updated: 2026-12-24  ![License](https://img.shields.io/badge/license-other-blue)
+  - Created: 2012-03-12  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-other-blue)
 
 - [codeforces-go](https://github.com/EndlessCheng/codeforces-go) ★8846
   - 算法竞赛模板库 by 灵茶山艾府 💭💡🎈
   - Created: 2019-09-23  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue) `acm-icpc` `algorithm` `algorithms`
 
-- [goldmark](https://github.com/yuin/goldmark) ★5152
+- [goldmark](https://github.com/yuin/goldmark) ★5153
   - :trophy: The Golden Swiss Army Knife for markdown processing. 100% CommonMark compliant, AST w/ CST, Extensible, Fast, CJK-friendly.
   - Created: 2019-04-26  Updated: 2026-12-21  ![License](https://img.shields.io/badge/license-mit-blue) `commonmark` `go` `golang`
 
@@ -812,7 +812,7 @@ Total Starred Repositories: 397
   - ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources.
   - Created: 2024-04-07  Updated: 2026-12-27  
 
-- [geektime-books](https://github.com/CyberCommy/geektime-books) ★13511
+- [geektime-books](https://github.com/CyberCommy/geektime-books) ★13510
   - :books: 极客时间电子书
   - Created: 2023-01-26  Updated: 2023-01-26  
 
@@ -824,7 +824,7 @@ Total Starred Repositories: 397
   - Check your ranking in GitHub! Don't forget to star ⭐ this repository.
   - Created: 2021-06-03  Updated: 2026-12-27  
 
-- [cvelistV5](https://github.com/CVEProject/cvelistV5) ★3455
+- [cvelistV5](https://github.com/CVEProject/cvelistV5) ★3458
   - CVE cache of the official CVE List in CVE JSON 5 format
   - Created: 2022-02-08  Updated: 2026-12-27  
 
@@ -874,7 +874,7 @@ Total Starred Repositories: 397
 
 - [top_1m_domains](https://github.com/adysec/top_1m_domains) ★183
   - 前1M域名列表（alexa替代品）| 免费且可直接下载的前100万域名列表，是Alexa.com服务（已下线）的替代品。这些替代服务提供了在没有Alexa.com的情况下获取top 1m域名数据的解决方案。
-  - Created: 2024-06-07  Updated: 2026-12-26  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `1m` `alexa` `alexa-domains`
+  - Created: 2024-06-07  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `1m` `alexa` `alexa-domains`
 
 - [java-to-kotlin-guide](https://github.com/wwtg99/java-to-kotlin-guide) ★155
   - 给 Java 开发者看的 Kotlin 快速入门指南。
@@ -938,9 +938,9 @@ Total Starred Repositories: 397
   - 得意黑 Smiley Sans：一款在人文观感和几何特征中寻找平衡的中文黑体
   - Created: 2022-11-11  Updated: 2024-12-10  ![License](https://img.shields.io/badge/license-ofl-1.1-blue) `cjk` `cjk-font` `font`
 
-- [cve](https://github.com/trickest/cve) ★8343
+- [cve](https://github.com/trickest/cve) ★8344
   - Gather and update all available and newest CVEs with their PoC.
-  - Created: 2022-01-31  Updated: 2026-12-26  ![License](https://img.shields.io/badge/license-mit-blue) `cve` `cve-poc` `exploit`
+  - Created: 2022-01-31  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue) `cve` `cve-poc` `exploit`
 
 - [proposal](https://github.com/golang/proposal) ★3464
   - Go Project Design Documents
@@ -956,7 +956,7 @@ Total Starred Repositories: 397
 
 - [IP_database](https://github.com/adysec/IP_database) ★759
   - IP地址库 | GeoLite数据库每日更新，纯真ip库每日更新，ip2region每日更新，17monipdb每日更新，ipv6wry每日更新，IPDB每日更新，DB-IP每日更新
-  - Created: 2024-07-03  Updated: 2026-12-26  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `action` `daily` `geoip`
+  - Created: 2024-07-03  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `action` `daily` `geoip`
 
 - [TuHome](https://github.com/cheezhi/TuHome) ★127
   - 一个简洁、轻快的开源的毛玻璃风格个人主页主题
@@ -1060,7 +1060,7 @@ Total Starred Repositories: 397
   - 网易云音乐 Node.js API service
   - Created: 2016-06-22  Updated: 2024-02-28  ![Archived](https://img.shields.io/badge/-Archived-red) `api` `apis` `cloudmusic`
 
-- [bilibili-API-collect](https://github.com/SocialSisterYi/bilibili-API-collect) ★20061
+- [bilibili-API-collect](https://github.com/SocialSisterYi/bilibili-API-collect) ★20060
   - No description
   - Created: 2020-03-04  Updated: 2026-01-30  ![Archived](https://img.shields.io/badge/-Archived-red)
 
@@ -1072,7 +1072,7 @@ Total Starred Repositories: 397
   - PowerSploit - A PowerShell Post-Exploitation Framework
   - Created: 2012-05-26  Updated: 2020-08-17  ![Archived](https://img.shields.io/badge/-Archived-red) ![License](https://img.shields.io/badge/license-other-blue)
 
-- [LenovoLegionToolkit](https://github.com/BartoszCichecki/LenovoLegionToolkit) ★7505
+- [LenovoLegionToolkit](https://github.com/BartoszCichecki/LenovoLegionToolkit) ★7504
   - Lightweight Lenovo Vantage and Hotkeys replacement for Lenovo Legion laptops.
   - Created: 2021-10-19  Updated: 2025-07-24  ![Archived](https://img.shields.io/badge/-Archived-red) ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `hotkeys` `legion` `lenovo`
 
@@ -1166,19 +1166,19 @@ Total Starred Repositories: 397
 
 ### GitHub官方语言分类
 
-- [vscode](https://github.com/microsoft/vscode) ★194772
+- [vscode](https://github.com/microsoft/vscode) ★194778
   - Visual Studio Code
   - Created: 2015-09-03  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue) `editor` `electron` `microsoft`
 
-- [dokploy](https://github.com/Dokploy/dokploy) ★39229
+- [dokploy](https://github.com/Dokploy/dokploy) ★39234
   - Open Source Alternative to Vercel, Netlify and Heroku.
-  - Created: 2024-04-19  Updated: 2026-12-25  ![License](https://img.shields.io/badge/license-other-blue) `agents` `ai` `backend`
+  - Created: 2024-04-19  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-other-blue) `agents` `ai` `backend`
 
 - [fingerprintjs](https://github.com/fingerprintjs/fingerprintjs) ★29050
   - The most advanced free and open-source browser fingerprinting library
   - Created: 2015-02-11  Updated: 2026-12-25  ![License](https://img.shields.io/badge/license-mit-blue) `audio-fingerprinting` `browser` `browser-fingerprint`
 
-- [Trellis](https://github.com/mindfold-ai/Trellis) ★15222
+- [Trellis](https://github.com/mindfold-ai/Trellis) ★15223
   - The best agent harness.
   - Created: 2026-01-26  Updated: 2026-09-29  ![License](https://img.shields.io/badge/license-agpl-3.0-blue) `agentic-coding` `ai-workflow` `claudecode`
 
@@ -1200,7 +1200,7 @@ Total Starred Repositories: 397
 
 - [bz](https://github.com/yeshimei/bz) ★279
   - 日记、备忘，收藏，归物、读书观影、游戏、剪藏、番茄钟，复习、安全加密（密码本+保险库），ai知识库（知识盒+第二大脑），工具坞，还有一只桌宠猫
-  - Created: 2026-08-07  Updated: 2026-12-24  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `diary` `markdown` `note-taking`
+  - Created: 2026-08-07  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `diary` `markdown` `note-taking`
 
 - [hexon](https://github.com/gethexon/hexon) ★153
   - Let's hexo online.
@@ -1256,11 +1256,11 @@ Total Starred Repositories: 397
 
 ### GitHub官方语言分类
 
-- [linux](https://github.com/torvalds/linux) ★258080
+- [linux](https://github.com/torvalds/linux) ★258104
   - Linux kernel source tree
   - Created: 2011-09-04  Updated: 2026-12-24  ![License](https://img.shields.io/badge/license-other-blue)
 
-- [PowerToys](https://github.com/microsoft/PowerToys) ★143086
+- [PowerToys](https://github.com/microsoft/PowerToys) ★143100
   - Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
   - Created: 2019-05-01  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue) `advanced-paste` `color-picker` `command-palette`
 
@@ -1276,7 +1276,7 @@ Total Starred Repositories: 397
   - Unofficial mirror of mob development branch
   - Created: 2016-04-03  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-lgpl-2.1-blue) `c` `compiler` `jit`
 
-- [busybox](https://github.com/mirror/busybox) ★2209
+- [busybox](https://github.com/mirror/busybox) ★2210
   - BusyBox mirror
   - Created: 2013-01-09  Updated: 2024-09-25  ![License](https://img.shields.io/badge/license-other-blue)
 
@@ -1382,7 +1382,7 @@ Total Starred Repositories: 397
   - A full-featured download manager.
   - Created: 2026-03-16  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue) `aria2` `bittorent` `downloader`
 
-- [FeatherKit](https://github.com/Mystic-Stars/FeatherKit) ★74
+- [FeatherKit](https://github.com/Mystic-Stars/FeatherKit) ★73
   - A lightweight, offline developer toolkit built with Rust and CPUI
   - Created: 2026-12-05  Updated: 2026-12-19  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `cpui` `desktop-app` `developer-tools`
 
@@ -1472,9 +1472,9 @@ Total Starred Repositories: 397
 
 - [twikoo](https://github.com/twikoojs/twikoo) ★2321
   - 💬 一个简洁、安全、免费的静态网站评论系统 | A simple, safe, free comment system.
-  - Created: 2020-05-24  Updated: 2026-12-24  ![License](https://img.shields.io/badge/license-mit-blue) `cloudbase` `comment` `comment-system`
+  - Created: 2020-05-24  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue) `cloudbase` `comment` `comment-system`
 
-- [Ech0](https://github.com/lin-snow/Ech0) ★2162
+- [Ech0](https://github.com/lin-snow/Ech0) ★2165
   - Ech0 – An open-source, self-hosted lightweight publishing platform for personal idea sharing.
   - Created: 2025-03-21  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-agpl-3.0-blue) `ech0` `go` `golang`
 
@@ -1486,7 +1486,7 @@ Total Starred Repositories: 397
   - 🌌 为表达而生的静态博客框架 · A static blog framework for your voice. Vue 3 + Vite, AI-ready (Skills / MCP / llms.txt)
   - Created: 2022-03-08  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue) `agent-skills` `blog` `blog-framework`
 
-- [Axolotl](https://github.com/Axolotl-Launcher/Axolotl) ★1066
+- [Axolotl](https://github.com/Axolotl-Launcher/Axolotl) ★1069
   - 开源，跨平台的下一代启动器
   - Created: 2026-07-13  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-other-blue) `minecraft` `minecraft-launcher` `rust`
 
@@ -1534,7 +1534,7 @@ Total Starred Repositories: 397
   - Halo 版本的樱花🌸主题
   - Created: 2020-05-31  Updated: 2026-12-26  ![License](https://img.shields.io/badge/license-mit-blue) `blog` `halo` `halo-theme`
 
-- [homepage](https://github.com/ZYYO666/homepage) ★831
+- [homepage](https://github.com/ZYYO666/homepage) ★830
   - 我的个人主页，homepage,个人引导页,简约主页,个人导航
   - Created: 2024-01-11  Updated: 2026-10-22  
 
@@ -1556,15 +1556,15 @@ Total Starred Repositories: 397
 
 ### GitHub官方语言分类
 
-- [skills](https://github.com/mattpocock/skills) ★358373
+- [skills](https://github.com/mattpocock/skills) ★358506
   - Skills for Real Engineers. Straight from my .agents directory.
   - Created: 2026-02-03  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue)
 
-- [fq-book](https://github.com/hoochanlon/fq-book) ★9965
+- [fq-book](https://github.com/hoochanlon/fq-book) ★9966
   - 📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明
   - Created: 2018-05-26  Updated: 2026-12-19  `deep-web` `digital-certificate` `fq-book`
 
-- [LinuxMirrors](https://github.com/SuperManito/LinuxMirrors) ★7899
+- [LinuxMirrors](https://github.com/SuperManito/LinuxMirrors) ★7900
   - GNU/Linux 更换系统软件源脚本及 Docker 安装与换源脚本
   - Created: 2021-01-25  Updated: 2026-12-24  ![License](https://img.shields.io/badge/license-mit-blue) `almalinux` `alpine` `archlinux`
 
@@ -1608,7 +1608,7 @@ Total Starred Repositories: 397
   - CloudMoe Windows 10/11 Activation Toolkit get digital license, the best open source Win 10/11 activator in GitHub. GitHub 上最棒的开源 Win10/Win11 数字权利（数字许可证）激活工具！
   - Created: 2018-05-27  Updated: 2026-09-20  ![License](https://img.shields.io/badge/license-other-blue) `activation-toolkit` `activator` `digital-license`
 
-- [DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer) ★12462
+- [DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer) ★12464
   - Driver Store Explorer
   - Created: 2016-06-15  Updated: 2026-12-22  ![License](https://img.shields.io/badge/license-gpl-2.0-blue) `driver` `driver-store` `driverstore`
 
@@ -1644,7 +1644,7 @@ Total Starred Repositories: 397
 
 ### GitHub官方语言分类
 
-- [dev-sidecar](https://github.com/docmirror/dev-sidecar) ★25645
+- [dev-sidecar](https://github.com/docmirror/dev-sidecar) ★25648
   - 开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速
   - Created: 2020-09-29  Updated: 2026-12-24  ![License](https://img.shields.io/badge/license-mpl-2.0-blue) `dev-sidecar` `dns-ip` `electron`
 
@@ -1662,7 +1662,7 @@ Total Starred Repositories: 397
 
 ### GitHub官方主题分类
 
-- [free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) ★119867
+- [free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) ★119871
   - :books: 免费的计算机编程类中文书籍，欢迎投稿
   - Created: 2013-11-04  Updated: 2026-07-29  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `android` `angular` `books`
 
@@ -1722,7 +1722,7 @@ Total Starred Repositories: 397
 
 ### GitHub官方语言分类
 
-- [Win11Debloat](https://github.com/Raphire/Win11Debloat) ★66911
+- [Win11Debloat](https://github.com/Raphire/Win11Debloat) ★66952
   - A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.
   - Created: 2020-10-27  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-mit-blue) `automated` `bloatware` `bloatware-removal`
 
@@ -1760,7 +1760,7 @@ Total Starred Repositories: 397
 
 ### GitHub官方语言分类
 
-- [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) ★204713
+- [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) ★204736
   - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.
   - Created: 2020-01-12  Updated: 2026-11-11  ![License](https://img.shields.io/badge/license-gpl-3.0-blue) `activator` `hwid` `kms`
 
@@ -1790,7 +1790,7 @@ Total Starred Repositories: 397
 
 ### GitHub官方语言分类
 
-- [llvm-project](https://github.com/llvm/llvm-project) ★42002
+- [llvm-project](https://github.com/llvm/llvm-project) ★42006
   - The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
   - Created: 2016-12-07  Updated: 2026-12-27  ![License](https://img.shields.io/badge/license-other-blue)
 
@@ -1840,7 +1840,7 @@ Total Starred Repositories: 397
 
 ### GitHub官方主题分类
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★84374
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★84390
   - Learn AI Engineering! Learn it. Build it. Ship it for others.
   - Created: 2026-03-18  Updated: 2026-12-26  ![License](https://img.shields.io/badge/license-mit-blue) `agent-swarm` `agents` `ai`
 
